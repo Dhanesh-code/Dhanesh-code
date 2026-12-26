@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E2633" stroke-width="0.7"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="880" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.09"/>
+    </linearGradient>
+    <linearGradient id="line" x1="40" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="196" rx="14" fill="#0B0F17" stroke="#222C3C" stroke-width="1"/>
+  <rect width="880" height="196" rx="14" fill="url(#grid)" opacity="0.65"/>
+  <rect width="880" height="196" rx="14" fill="url(#accent)"/>
+
+  <rect x="44" y="42" width="44" height="3" rx="1.5" fill="url(#line)"/>
+  <text x="100" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#7C8BA1" letter-spacing="1.8">SYSTEMS · PERFORMANCE · DEVELOPER TOOLS</text>
+
+  <text x="44" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#F1F5F9" letter-spacing="-0.8">Dhanesh Singh</text>
+  <text x="44" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" fill="#94A3B8">Building fast, low-overhead desktop software and local tooling for developers &amp; AI agents in Rust and C++.</text>
+
+  <g transform="translate(44, 152)">
+    <rect width="208" height="24" rx="12" fill="#131B29" stroke="#263246"/>
+    <circle cx="14" cy="12" r="3.5" fill="#22D3EE"/>
+    <text x="26" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#CBD5E1">Rust · C++ · Windows · Linux · macOS</text>
+  </g>
+  <g transform="translate(264, 152)">
+    <rect width="212" height="24" rx="12" fill="#131B29" stroke="#263246"/>
+    <text x="14" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#CBD5E1">Currently shipping: Vortex &amp; vx</text>
+  </g>
+</svg>
