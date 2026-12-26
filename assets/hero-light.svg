@@ -1,35 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="212" viewBox="0 0 880 212" fill="none">
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E2E8F0" stroke-width="0.7"/>
     </pattern>
-    <linearGradient id="accent" x1="0" y1="0" x2="880" y2="196" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.08"/>
-      <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#0891B2" stop-opacity="0.06"/>
-    </linearGradient>
-    <linearGradient id="line" x1="40" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+    <radialGradient id="glow" cx="82%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0.08"/>
+      <stop offset="60%" stop-color="#2563EB" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#2563EB"/>
       <stop offset="100%" stop-color="#0891B2"/>
     </linearGradient>
   </defs>
-  <rect width="880" height="196" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
-  <rect width="880" height="196" rx="14" fill="url(#grid)" opacity="0.7"/>
-  <rect width="880" height="196" rx="14" fill="url(#accent)"/>
+  <rect width="880" height="212" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <rect width="880" height="212" rx="14" fill="url(#g)" opacity="0.65"/>
+  <rect width="880" height="212" rx="14" fill="url(#glow)"/>
 
-  <rect x="44" y="42" width="44" height="3" rx="1.5" fill="url(#line)"/>
-  <text x="100" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#64748B" letter-spacing="1.8">SYSTEMS · PERFORMANCE · DEVELOPER TOOLS</text>
+  <rect x="44" y="40" width="36" height="2.5" rx="1.25" fill="url(#bar)"/>
+  <text x="90" y="45" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#64748B" letter-spacing="1.6">SYSTEMS  ·  PERFORMANCE  ·  TOOLING</text>
 
-  <text x="44" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#0F172A" letter-spacing="-0.8">Dhanesh Singh</text>
-  <text x="44" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" fill="#475569">Building fast, low-overhead desktop software and local tooling for developers &amp; AI agents in Rust and C++.</text>
+  <text x="44" y="102" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#0F172A" letter-spacing="-0.8">Dhanesh Singh</text>
+  <text x="44" y="132" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#475569">Low-overhead desktop software and local tooling in Rust &amp; C++.</text>
 
-  <g transform="translate(44, 152)">
-    <rect width="208" height="24" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
-    <circle cx="14" cy="12" r="3.5" fill="#0891B2"/>
-    <text x="26" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#334155">Rust · C++ · Windows · Linux · macOS</text>
+  <g transform="translate(44, 154)">
+    <rect width="298" height="28" rx="14" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <circle cx="15" cy="14" r="3.5" fill="#0891B2"/>
+    <text x="27" y="18" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155">Rust · C++ · Win · Linux · macOS</text>
   </g>
-  <g transform="translate(264, 152)">
-    <rect width="212" height="24" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
-    <text x="14" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#334155">Currently shipping: Vortex &amp; vx</text>
+  <g transform="translate(354, 154)">
+    <rect width="176" height="28" rx="14" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="16" y="18" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155">Shipping: Vortex &amp; vx</text>
+  </g>
+
+  <g transform="translate(596, 44)">
+    <rect width="244" height="128" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <circle cx="18" cy="18" r="3" fill="#CBD5E1"/>
+    <circle cx="30" cy="18" r="3" fill="#CBD5E1"/>
+    <circle cx="42" cy="18" r="3" fill="#CBD5E1"/>
+    <text x="226" y="22" text-anchor="end" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#94A3B8">VERIFIED</text>
+    <line x1="0" y1="34" x2="244" y2="34" stroke="#E2E8F0"/>
+
+    <text x="18" y="58" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#64748B">cold index</text>
+    <text x="226" y="58" text-anchor="end" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#0F172A">913 ms</text>
+    <text x="18" y="80" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#64748B">warm repo</text>
+    <text x="226" y="80" text-anchor="end" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#0891B2">1.78 ms</text>
+    <text x="18" y="102" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#64748B">mcp latency</text>
+    <text x="226" y="102" text-anchor="end" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#0F172A">0.20 ms</text>
   </g>
 </svg>

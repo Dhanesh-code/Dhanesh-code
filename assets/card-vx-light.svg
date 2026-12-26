@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="148" viewBox="0 0 432 148" fill="none">
+  <rect width="432" height="148" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="22" y="22" width="32" height="2.5" rx="1.25" fill="#0891B2"/>
+  <text x="410" y="27" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10" fill="#64748B">CLI · MCP</text>
+  <text x="22" y="56" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#0F172A">vx</text>
+  <text x="22" y="80" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Read-only local code search CLI &amp; MCP server</text>
+  <text x="22" y="98" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">built for Claude Code, Cursor, Codex &amp; Antigravity.</text>
+  <text x="22" y="128" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#0891B2">1.78 ms warm  ·  0.20 ms MCP  ·  51–100% fewer tok</text>
+</svg>

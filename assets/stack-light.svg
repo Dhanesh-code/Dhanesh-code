@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="128" viewBox="0 0 880 128" fill="none">
+  <rect width="880" height="128" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="36" y="34" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B" letter-spacing="1.6">FOCUS &amp; ENGINEERING PRINCIPLES</text>
+  <text x="36" y="64" font-family="Consolas, Menlo, monospace" font-size="11.5" fill="#64748B">stack</text>
+  <text x="128" y="64" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#0F172A">Rust · C++ · Python · TypeScript</text>
+  <text x="36" y="88" font-family="Consolas, Menlo, monospace" font-size="11.5" fill="#64748B">focus</text>
+  <text x="128" y="88" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#0F172A">Systems performance · Indexing · Local-first tools · AI agent infrastructure</text>
+  <text x="36" y="112" font-family="Consolas, Menlo, monospace" font-size="11.5" fill="#64748B">ethos</text>
+  <text x="128" y="112" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Measure before claiming · Publish honest caveats · Zero telemetry by default</text>
+</svg>

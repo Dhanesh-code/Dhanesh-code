@@ -1,20 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="232" viewBox="0 0 880 232" fill="none">
-  <rect width="880" height="232" rx="14" fill="#0B0F17" stroke="#222C3C"/>
-  <text x="36" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#7C8BA1" letter-spacing="1.6">VERIFIED BENCHMARK SNAPSHOT · LOWER IS BETTER (LOG-SCALED VISUALS, EXACT LABELS)</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="252" viewBox="0 0 880 252" fill="none">
+  <rect width="880" height="252" rx="14" fill="#0C111B" stroke="#212936"/>
+  <text x="36" y="36" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7D8CA3" letter-spacing="1.6">VERIFIED BENCHMARKS  ·  LOWER IS BETTER  ·  LINEAR SCALE PER ROW</text>
 
-  <!-- Row 1 -->
-  <text x="36" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">Vortex vs Everything 1.5a (cold build, 1.57M records)</text>
-  <rect x="36" y="88" width="210" height="12" rx="6" fill="#22D3EE"/>
-  <text x="256" y="98" font-family="ui-monospace, monospace" font-size="11.5" fill="#F1F5F9">913 ms (Vortex)</text>
-  <rect x="36" y="106" width="440" height="12" rx="6" fill="#2B3648"/>
-  <text x="486" y="116" font-family="ui-monospace, monospace" font-size="11.5" fill="#94A3B8">1,921 ms (Everything 1.5a)</text>
+  <!-- Row 1: Cold build -->
+  <text x="36" y="72" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">Vortex vs Everything 1.5a</text>
+  <text x="240" y="72" font-family="Consolas, Menlo, monospace" font-size="11" fill="#64748B">1.57M live records · cold build</text>
+  <rect x="36" y="84" width="600" height="9" rx="4.5" fill="#151D2B"/>
+  <rect x="36" y="84" width="285" height="9" rx="4.5" fill="#22D3EE"/>
+  <text x="844" y="92" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="11" fill="#F1F5F9">913 ms  vs  1,921 ms</text>
 
-  <!-- Row 2 -->
-  <text x="36" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">vx vs ripgrep (warm repo search, rust-lang/rust 64k+ docs)</text>
-  <rect x="36" y="160" width="14" height="12" rx="6" fill="#3B82F6"/>
-  <text x="60" y="170" font-family="ui-monospace, monospace" font-size="11.5" fill="#F1F5F9">1.78 ms (vx, Linux CI)</text>
-  <rect x="36" y="178" width="540" height="12" rx="6" fill="#2B3648"/>
-  <text x="586" y="188" font-family="ui-monospace, monospace" font-size="11.5" fill="#94A3B8">674.04 ms (ripgrep · 378x)</text>
+  <!-- Row 2: Single-file 274 MB -->
+  <text x="36" y="130" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">vx vs ripgrep (single-file)</text>
+  <text x="240" y="130" font-family="Consolas, Menlo, monospace" font-size="11" fill="#64748B">274 MB unindexed · Windows local</text>
+  <rect x="36" y="142" width="600" height="9" rx="4.5" fill="#151D2B"/>
+  <rect x="36" y="142" width="170" height="9" rx="4.5" fill="#3B82F6"/>
+  <text x="844" y="150" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="11" fill="#F1F5F9">35.1 ms  vs  123.5 ms</text>
 
-  <text x="36" y="214" font-family="ui-monospace, monospace" font-size="10.5" fill="#64748B">Exact hit parity verified. Full tables &amp; honest caveats at github.com/Dhanesh-code/vx</text>
+  <!-- Row 3: Warm repo -->
+  <text x="36" y="188" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">vx vs ripgrep (warm repo)</text>
+  <text x="240" y="188" font-family="Consolas, Menlo, monospace" font-size="11" fill="#64748B">rust-lang/rust 64k+ docs · Linux CI</text>
+  <rect x="36" y="200" width="600" height="9" rx="4.5" fill="#151D2B"/>
+  <rect x="36" y="200" width="6" height="9" rx="3" fill="#22D3EE"/>
+  <text x="844" y="208" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="11" fill="#F1F5F9">1.78 ms  vs  674.0 ms</text>
+
+  <text x="36" y="234" font-family="Consolas, Menlo, monospace" font-size="10" fill="#64748B">Track width = slower baseline. Exact hit parity checked. Full 3-OS tables &amp; honest caveats at github.com/Dhanesh-code/vx</text>
 </svg>
