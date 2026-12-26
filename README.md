@@ -11,9 +11,9 @@
     <td width="50%" valign="top">
       <a href="https://github.com/Dhanesh-code/vx">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-vx-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-vx-light.svg">
-          <img alt="vx CLI and MCP" src="./assets/card-vx-dark.svg" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-vx-dark.svg?v=2">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-vx-light.svg?v=2">
+          <img alt="vx CLI and MCP" src="./assets/card-vx-dark.svg?v=2" width="100%">
         </picture>
       </a>
     </td>
